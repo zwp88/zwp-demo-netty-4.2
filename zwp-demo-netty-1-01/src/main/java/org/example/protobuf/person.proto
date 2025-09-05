@@ -1,0 +1,8 @@
+syntax = "proto3";  // 使用 proto3 语法
+
+// 定义一个消息类型 Person
+message Person {
+    string name = 1;     // 字段 name，类型为 string，编号为 1
+    int32 id = 2;        // 字段 id，类型为 int32，编号为 2
+    string email = 3;    // 字段 email，类型为 string，编号为 3
+}
